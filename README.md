@@ -32,6 +32,8 @@ shipping-strategy/
 └── README.md              # This file
 ```
 
+## Link: https://pratik667.github.io/strategypattern/index.html
+
 ## 🚀 How to Run
 
 ### Option 1: Direct File Access (Limited)
